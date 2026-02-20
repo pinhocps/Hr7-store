@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>HR7 STORE</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: url('https://i.imgur.com/your-image.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+}
+
+header {
+  background: black;
+  padding: 15px;
+  color: red;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  box-shadow: 0 0 15px red;
+}
+
+.online {
+  height: 10px;
+  width: 10px;
+  background: lime;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  margin: 20px;
+  width: 260px;
+  background: rgba(0,0,0,0.9);
+  border: 1px solid red;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 0 15px red;
+}
+
+button {
+  background: red;
+  border: none;
+  padding: 10px;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+#popup {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: black;
+  border: 2px solid red;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px red;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div>🔥 MAIS DE 100 VENDAS</div>
+  <div><span class="online"></span>CLIENTES ONLINE 200</div>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>Painel dos Deuses</h3>
+    <p>R$ 1,50</p>
+    <button onclick="comprar()">Comprar</button>
+  </div>
+
+  <div class="card">
+    <h3>Painel FFH4 Mobile iOS</h3>
+    <p>R$ 5,00</p>
+    <button onclick="comprar()">Comprar</button>
+  </div>
+
+  <div class="card">
+    <h3>Painel Headshot Supremo</h3>
+    <p>R$ 7,50</p>
+    <button onclick="comprar()">Comprar</button>
+  </div>
+
+  <div class="card">
+    <h3>Aimbot Ultra Pro</h3>
+    <p>R$ 12,50</p>
+    <button onclick="comprar()">Comprar</button>
+  </div>
+
+  <div class="card">
+    <h3>ESP Vision Hack</h3>
+    <p>R$ 13,90</p>
+    <button onclick="comprar()">Comprar</button>
+  </div>
+
+  <div class="card">
+    <h3>No Recoil Master</h3>
+    <p>R$ 14,50</p>
+    <button onclick="comprar()">Comprar</button>
+  </div>
+
+  <div class="card">
+    <h3>AimLock Brutal</h3>
+    <p>R$ 15,00</p>
+    <button onclick="comprar()">Comprar</button>
+  </div>
+
+  <div class="card">
+    <h3>FOV Expansor Pro</h3>
+    <p>R$ 16,00</p>
+    <button onclick="comprar()">Comprar</button>
+  </div>
+
+  <div class="card">
+    <h3>Pacote Deus Supremo</h3>
+    <p>R$ 17,00</p>
+    <button onclick="comprar()">Comprar</button>
+  </div>
+
+</div>
+
+<div id="popup">
+  <h3>💸 PAGAMENTO VIA PIX</h3>
+  <p style="color:lime;">PIX imediato = entrega rápida ⚡</p>
+  <p>Chave:</p>
+  <b id="pix" style="color:lime;">
+    7deae204-6e54-43d2-ab54-4023482b6dab
+  </b>
+  <br><br>
+  <button onclick="copiar()">Copiar chave</button>
+  <br><br>
+  <button onclick="fechar()">Fechar</button>
+</div>
+
+<script>
+function comprar() {
+  document.getElementById("popup").style.display = "block";
+}
+
+function fechar() {
+  document.getElementById("popup").style.display = "none";
+}
+
+function copiar() {
+  let chave = document.getElementById("pix").innerText;
+  navigator.clipboard.writeText(chave);
+  alert("Chave PIX copiada! Entrega será feita em 3 dias.");
+}
+</script>
+
+</body>
+</html>
